@@ -52,6 +52,7 @@ dependencies {
     implementation(libs.androidx.compose.material3)
     // For build.gradle.kts (Kotlin DSL)
     implementation("androidx.compose.material:material-icons-extended")
+    implementation(libs.androidx.ui)
 
     // For build.gradle (Groovy DSL)
     // implementation "androidx.compose.material:material-icons-extended"
